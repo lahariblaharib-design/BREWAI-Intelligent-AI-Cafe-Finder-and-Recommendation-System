@@ -1,0 +1,64 @@
+/* BREWAI theme: coffee brown #4B2E1E / #6F4E37, cream #FFF8EE, beige #F3E9DC, white */
+.block-container { padding-top: 1.6rem; max-width: 1200px; }
+h1, h2, h3, h4 { color: #4B2E1E; }
+
+[data-testid="stSidebar"] { background: #F3E9DC; border-right: 1px solid #E3D3BC; }
+.brand { font-size: 1.9rem; font-weight: 800; color: #4B2E1E; letter-spacing: 1px; }
+.brand-sub { font-size: .85rem; color: #8A6F5A; margin-bottom: .8rem; }
+.side-note { font-size: .75rem; color: #8A6F5A; margin-top: 1.2rem; line-height: 1.4; }
+
+.hero { background: linear-gradient(135deg, #4B2E1E 0%, #7B4B2A 100%); color: #FFF8EE;
+        padding: 2rem 2.2rem; border-radius: 18px; margin-bottom: 1.2rem; }
+.hero h1 { color: #FFF8EE; margin: 0 0 .3rem 0; font-size: 2.4rem; }
+.hero p { margin: .2rem 0; color: #F3E9DC; font-size: 1.02rem; }
+
+.page-title { font-size: 1.9rem; font-weight: 800; color: #4B2E1E; }
+.page-sub { color: #8A6F5A; margin-bottom: 1rem; }
+
+.demo-note { background: #FFF1D6; border-left: 5px solid #C99A4B; color: #5A4020;
+             padding: .6rem .9rem; border-radius: 8px; font-size: .85rem; margin: .6rem 0 1rem 0; }
+
+.kpi { background: #FFFFFF; border: 1px solid #E8DCC8; border-radius: 14px; padding: 1rem .6rem;
+       text-align: center; box-shadow: 0 2px 6px rgba(75,46,30,.08); }
+.kpi .icon { font-size: 1.5rem; }
+.kpi .value { font-size: 1.7rem; font-weight: 800; color: #4B2E1E; }
+.kpi .label { color: #8A6F5A; font-size: .82rem; }
+
+.feature { background: #FFFFFF; border: 1px solid #E8DCC8; border-radius: 14px; padding: .9rem 1rem;
+           margin-bottom: .4rem; min-height: 105px; }
+.feature b { color: #4B2E1E; }
+.feature span { color: #7A6352; font-size: .88rem; }
+
+.cafe-card { background: #FFFFFF; border: 1px solid #E8DCC8; border-radius: 16px; overflow: hidden;
+             box-shadow: 0 3px 10px rgba(75,46,30,.10); margin-bottom: .5rem; }
+.cafe-img { height: 96px; display: flex; align-items: center; justify-content: center;
+            font-size: 2.8rem; position: relative; }
+.demo-badge, .user-badge, .score-badge { position: absolute; top: 8px; font-size: .65rem; font-weight: 700;
+            padding: 3px 8px; border-radius: 20px; }
+.demo-badge { left: 8px; background: #FFF1D6; color: #8A5A10; border: 1px solid #E3BF7A; }
+.user-badge { left: 8px; background: #E1F0DC; color: #2F6B2F; border: 1px solid #A9D3A0; }
+.score-badge { right: 8px; background: #4B2E1E; color: #FFF8EE; font-size: .85rem; }
+.cafe-body { padding: .8rem 1rem 1rem 1rem; }
+.cafe-name { font-size: 1.1rem; font-weight: 700; color: #4B2E1E; }
+.cafe-meta { font-size: .85rem; color: #7A6352; margin: .2rem 0 .4rem 0; }
+.cafe-desc { font-size: .85rem; color: #5B4636; margin-bottom: .5rem; }
+.group-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .5px; color: #9A826D; margin-top: .3rem; }
+.chip { display: inline-block; background: #F3E9DC; color: #5B3A24; border-radius: 20px; padding: 2px 10px;
+        font-size: .75rem; margin: 2px 3px 2px 0; border: 1px solid #E3D3BC; }
+.chip-diff { background: #FFE3A8; border-color: #E0B85A; font-weight: 700; }
+.score-bar { background: #F0E4D2; border-radius: 8px; height: 8px; margin: .5rem 0; }
+.score-fill { background: linear-gradient(90deg, #A9744F, #4B2E1E); height: 8px; border-radius: 8px; }
+.reasons { margin: .3rem 0 0 0; padding-left: 1.1rem; font-size: .8rem; color: #5B4636; }
+
+table.compare { width: 100%; border-collapse: collapse; background: #FFFFFF; border-radius: 12px; overflow: hidden; }
+table.compare th { background: #4B2E1E; color: #FFF8EE; padding: .7rem; text-align: left; }
+table.compare td { padding: .6rem .7rem; border-bottom: 1px solid #EFE3D0; vertical-align: top; font-size: .9rem; }
+table.compare td.attr { background: #F3E9DC; font-weight: 700; color: #4B2E1E; width: 18%; }
+table.compare td.best { background: #DDF0D5; font-weight: 700; }
+table.compare td.diff { background: #FFF4DC; }
+.tag-diff { font-size: .65rem; background: #FFE3A8; color: #7A5410; border-radius: 10px; padding: 1px 6px; margin-left: 4px; }
+
+div.stButton > button, div[data-testid="stFormSubmitButton"] > button {
+    border-radius: 10px; border: 1px solid #6F4E37; font-weight: 600; }
+div[data-testid="stFormSubmitButton"] > button { background: #6F4E37; color: #FFF8EE; }
+div[data-testid="stFormSubmitButton"] > button:hover { background: #4B2E1E; color: #FFFFFF; }
